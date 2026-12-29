@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>课程作业展示 · 漆奕霏</title>
+<style>
+  :root{
+    --primary:#4F46E5; --primary-2:#7C3AED; --accent:#F97316;
+    --bg:#F8FAFC; --card:#FFFFFF; --text:#1E293B; --muted:#64748B;
+    --line:#E2E8F0; --radius:20px; --shadow:0 10px 30px rgba(31,41,55,.08);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  header{padding:64px 0 28px}
+  .eyebrow{display:inline-block;font-size:14px;color:var(--primary);background:#EEF2FF;border:1px solid #E0E7FF;border-radius:999px;padding:6px 14px;margin-bottom:18px}
+  h1{font-size:38px;line-height:1.25;margin-bottom:14px}
+  h1 .grad{background:linear-gradient(90deg,var(--primary),var(--primary-2),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:17px;color:var(--muted);max-width:620px}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:22px;font-size:15px;color:var(--muted)}
+  .meta b{color:var(--text)}
+
+  section{padding:20px 0 60px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s}
+  .card:hover{transform:translateY(-4px)}
+  .cover{height:150px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:34px;font-weight:800;letter-spacing:1px}
+  .cover.c1{background:linear-gradient(135deg,#6366F1,#8B5CF6,#EC4899)}
+  .cover.c2{background:linear-gradient(135deg,#0EA5E9,#22D3EE,#34D399)}
+  .cover.c3{background:linear-gradient(135deg,#F59E0B,#F97316,#EF4444)}
+  .cover.c4{background:linear-gradient(135deg,#10B981,#14B8A6,#0EA5E9)}
+  .body{padding:26px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .tag-row{display:flex;gap:8px;flex-wrap:wrap}
+  .tag{font-size:12px;color:var(--primary);background:#EEF2FF;border-radius:6px;padding:3px 10px}
+  .body h2{font-size:21px}
+  .body p{font-size:15px;color:var(--muted)}
+  .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:8px}
+  .open{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--primary)}
+  .open:hover{text-decoration:underline}
+  .code{font-size:13px;color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;background:#fff}
+  .foot-note{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--muted);font-size:14px}
+
+  @media(max-width:860px){.grid{grid-template-columns:1fr}h1{font-size:30px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="eyebrow">广东科技学院 · 市场营销升本一班 · 课程作业</span>
+    <h1>课程作业 <span class="grad">作品集</span></h1>
+    <p class="lead">以下为本学期新媒体技术应用相关实操考核作业，点击卡片可进入对应作业详情，查看成品、对话记录与创作说明。</p>
+    <div class="meta">
+      <span>姓名：<b>漆奕霏</b></span>
+      <span>班级：<b>市场营销升本一班</b></span>
+      <span>学号：<b>2026301010130</b></span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap grid">
+
+    <a class="card" href="hw1a/about.html">
+      <div class="cover c1">1A · 作品集网页</div>
+      <div class="body">
+        <div class="tag-row"><span class="tag">个人主页</span><span class="tag">HTML</span><span class="tag">求职作品集</span></div>
+        <h2>新媒体运营求职作品集网页</h2>
+        <p>单文件响应式个人主页，含个人介绍、两个作品展示位、联系表单与联系方式，附 AI 对话开发记录。</p>
+        <div class="foot"><span class="code">作业 1A</span><span class="open">查看作业 →</span></div>
+      </div>
+    </a>
+
+    <a class="card" href="hw2a/index.html">
+      <div class="cover c2">2A · AI 广告曲</div>
+      <div class="body">
+        <div class="tag-row"><span class="tag">AI 音乐</span><span class="tag">City Pop</span><span class="tag">提示词工程</span></div>
+        <h2>校园咖啡店周年庆广告曲《一整个夏天》</h2>
+        <p>20 秒 City Pop 复古复兴广告曲，附完整提示词原稿、逐要素说明与创作说明，成品可跳转汽水音乐收听。</p>
+        <div class="foot"><span class="code">作业 2A</span><span class="open">查看作业 →</span></div>
+      </div>
+    </a>
+
+    <a class="card" href="hw7a/index.html">
+      <div class="cover c3">7A · 全景漫游</div>
+      <div class="body">
+        <div class="tag-row"><span class="tag">720 云</span><span class="tag">360° 全景</span><span class="tag">空间漫游</span></div>
+        <h2>走进广东科技学院图书馆 · 全景漫游</h2>
+        <p>基于 720 云制作的校园图书馆 360° 全景漫游作品，附平台编辑器与作品信息记录截图。</p>
+        <div class="foot"><span class="code">作业 7A</span><span class="open">查看作业 →</span></div>
+      </div>
+    </a>
+
+    <a class="card" href="hw12a/index.html">
+      <div class="cover c4">12A · 活动策划</div>
+      <div class="body">
+        <div class="tag-row"><span class="tag">活动策划</span><span class="tag">新中式茶饮</span><span class="tag">预算 2000 元</span></div>
+        <h2>山茶屿 · 围炉煮茶圣诞快闪活动策划简案</h2>
+        <p>圣诞快闪茶会完整策划：主题口号、流程时间轴、2000 元预算表、四类宣传渠道与品牌关联点，附 Word 文档。</p>
+        <div class="foot"><span class="code">作业 12A</span><span class="open">查看作业 →</span></div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-note">
+    <span>© 2026 漆奕霏 · 市场营销升本一班</span>
+    <span>学号 2026301010130 · 广东科技学院</span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>漆奕霏 · 新媒体运营求职作品集</title>
+<style>
+  :root{
+    --primary:#4F46E5;
+    --primary-2:#7C3AED;
+    --accent:#F97316;
+    --bg:#F8FAFC;
+    --card:#FFFFFF;
+    --text:#1E293B;
+    --muted:#64748B;
+    --line:#E2E8F0;
+    --radius:20px;
+    --shadow:0 10px 30px rgba(31,41,55,.08);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.7;
+  }
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* ===== 页头 ===== */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.85);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{font-weight:700;font-size:18px}
+  .brand span{color:var(--primary)}
+  .nav-links{display:flex;gap:28px;font-size:15px;color:var(--muted)}
+  .nav-links a{transition:color .2s}
+  .nav-links a:hover{color:var(--primary)}
+  .nav-tag{font-size:13px;color:var(--primary);background:#EEF2FF;border:1px solid #E0E7FF;border-radius:999px;padding:4px 12px}
+
+  /* ===== Hero ===== */
+  .hero{padding:80px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .hero .eyebrow{display:inline-block;font-size:14px;color:var(--primary);background:#EEF2FF;border:1px solid #E0E7FF;border-radius:999px;padding:6px 14px;margin-bottom:20px}
+  .hero h1{font-size:42px;line-height:1.25;margin-bottom:16px}
+  .hero h1 .grad{background:linear-gradient(90deg,var(--primary),var(--primary-2),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{font-size:17px;color:var(--muted);max-width:520px;margin-bottom:24px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+  .skill{font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--text)}
+  .btn-row{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;font-size:15px;font-weight:600;border-radius:12px;padding:13px 24px;transition:transform .15s,box-shadow .2s}
+  .btn-primary{background:linear-gradient(90deg,var(--primary),var(--primary-2));color:#fff;box-shadow:0 8px 20px rgba(79,70,229,.3)}
+  .btn-primary:hover{transform:translateY(-2px)}
+  .btn-ghost{background:var(--card);border:1px solid var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--primary);color:var(--primary)}
+
+  /* 头像卡片（SVG 插画） */
+  .avatar-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px;text-align:center}
+  .avatar-card svg{width:100%;height:auto}
+  .avatar-card .name{font-weight:700;font-size:18px;margin-top:10px}
+  .avatar-card .role{font-size:14px;color:var(--muted)}
+
+  /* ===== 通用区块 ===== */
+  section{padding:60px 0}
+  .sec-head{margin-bottom:36px}
+  .sec-head h2{font-size:30px;margin-bottom:8px}
+  .sec-head p{color:var(--muted)}
+  .sec-head .bar{display:inline-block;width:44px;height:5px;border-radius:999px;background:linear-gradient(90deg,var(--primary),var(--accent));margin-bottom:14px}
+
+  /* ===== 作品 ===== */
+  .works{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .work{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s}
+  .work:hover{transform:translateY(-4px)}
+  .cover{height:180px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:40px;font-weight:800;letter-spacing:1px}
+  .cover.c1{background:linear-gradient(135deg,#6366F1,#8B5CF6,#EC4899)}
+  .cover.c2{background:linear-gradient(135deg,#0EA5E9,#22D3EE,#34D399)}
+  .work-body{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .work-body h3{font-size:20px}
+  .work-meta{font-size:13px;color:var(--muted)}
+  .work-body p{font-size:15px;color:var(--text)}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .tag{font-size:12px;color:var(--primary);background:#EEF2FF;border-radius:6px;padding:3px 10px}
+  .work-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between}
+  .link-btn{background:none;border:none;cursor:pointer;color:var(--primary);font-size:15px;font-weight:600;padding:0}
+  .link-btn:hover{text-decoration:underline}
+  .work-detail{display:none;margin-top:6px;padding:14px;background:#F1F5F9;border-radius:12px;font-size:14px;color:var(--muted)}
+  .work-detail.open{display:block}
+
+  /* ===== 联系 ===== */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .contact-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:30px}
+  .contact-card h3{font-size:20px;margin-bottom:18px}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-size:14px;margin-bottom:6px;color:var(--text)}
+  .field input,.field textarea{
+    width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px;font-family:inherit;background:#fff;
+  }
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(79,70,229,.12)}
+  .field textarea{resize:vertical;min-height:110px}
+  .contact-list{list-style:none;display:flex;flex-direction:column;gap:16px}
+  .contact-list li{display:flex;gap:14px;align-items:flex-start}
+  .contact-list .icon{width:42px;height:42px;border-radius:12px;background:#EEF2FF;color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+  .contact-list .t{font-weight:600;font-size:15px}
+  .contact-list .d{font-size:14px;color:var(--muted)}
+  .form-msg{margin-top:14px;font-size:14px;color:#16A34A;display:none}
+  .form-msg.show{display:block}
+
+  /* ===== 页脚 ===== */
+  footer{border-top:1px solid var(--line);padding:30px 0;margin-top:20px;background:#fff}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;color:var(--muted);font-size:14px}
+  .foot .info{display:flex;gap:18px;flex-wrap:wrap}
+
+  /* ===== 响应式 ===== */
+  @media(max-width:860px){
+    .hero-grid,.works,.contact-grid{grid-template-columns:1fr}
+    .hero h1{font-size:32px}
+    .nav-links{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== 页头 ===== -->
+<header>
+  <div class="wrap nav">
+    <div class="brand">漆奕霏<span>·</span>Portfolio</div>
+    <nav class="nav-links">
+      <a href="#hero">首页</a>
+      <a href="#works">作品</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <span class="nav-tag">求职意向：新媒体运营</span>
+  </div>
+</header>
+
+<!-- ===== 主体：个人介绍 ===== -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">广东科技学院 · 市场营销方向 · 2027 届应届毕业生</span>
+      <h1>你好，我是 <span class="grad">漆奕霏</span><br>正在应聘新媒体运营岗位</h1>
+      <p class="lead">
+        擅长内容策划、文案撰写、社媒选题与数据复盘，熟悉短视频脚本、图文排版与活动策划。
+        希望从基础运营做起，用内容打动用户，用数据驱动增长。
+      </p>
+      <div class="skills">
+        <span class="skill">内容策划</span>
+        <span class="skill">文案撰写</span>
+        <span class="skill">短视频脚本</span>
+        <span class="skill">图文排版</span>
+        <span class="skill">选题策划</span>
+        <span class="skill">数据复盘</span>
+        <span class="skill">海报视觉</span>
+      </div>
+      <div class="btn-row">
+        <a href="#works" class="btn btn-primary">查看我的作品</a>
+        <a href="#contact" class="btn btn-ghost">联系我</a>
+      </div>
+    </div>
+
+    <div class="avatar-card">
+      <!-- 内联 SVG 头像插画 -->
+      <svg viewBox="0 0 240 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="个人头像插画">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#EEF2FF"/>
+            <stop offset="1" stop-color="#FCE7F3"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="240" height="220" rx="24" fill="url(#bg)"/>
+        <circle cx="120" cy="82" r="38" fill="#C7D2FE"/>
+        <path d="M60 180c6-34 30-52 60-52s54 18 60 52" fill="#C7D2FE"/>
+        <circle cx="120" cy="82" r="38" fill="#818CF8" opacity=".35"/>
+        <path d="M120 44a38 38 0 0 1 38 38c0 4-1 8-2 11-3-14-16-22-36-22s-33 8-36 22c-1-3-2-7-2-11a38 38 0 0 1 38-38z" fill="#312E81"/>
+        <circle cx="106" cy="84" r="4" fill="#1E293B"/>
+        <circle cx="134" cy="84" r="4" fill="#1E293B"/>
+        <path d="M110 100c6 5 14 5 20 0" stroke="#1E293B" stroke-width="3" stroke-linecap="round" fill="none"/>
+      </svg>
+      <div class="name">漆奕霏</div>
+      <div class="role">新媒体运营 · 内容 / 活动 / 社媒</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 作品展示位 ===== -->
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="bar"></span>
+      <h2>代表作品</h2>
+      <p>以下为我在校期间完成的内容策划与市场调研类作品，点击可查看详情。</p>
+    </div>
+
+    <div class="works">
+      <!-- 作品 1 -->
+      <article class="work">
+        <div class="cover c1">活动策划</div>
+        <div class="work-body">
+          <h3>连锁门店「双旦」活动新媒体推广方案</h3>
+          <div class="work-meta">角色：策划 · 文案 · 视觉物料</div>
+          <p>
+            为连锁门店策划跨年集章活动，联动 IP 形象设计集章玩法、奖品节奏与社媒传播内容，
+            覆盖朋友圈、社群与到店动线。
+          </p>
+          <div class="tags">
+            <span class="tag">活动策划</span>
+            <span class="tag">社媒文案</span>
+            <span class="tag">IP 视觉</span>
+            <span class="tag">玩法设计</span>
+          </div>
+          <div class="work-foot">
+            <button class="link-btn" data-detail="d1">查看详情 ↓</button>
+          </div>
+          <div class="work-detail" id="d1">
+            输出内容：活动主题与定位、九店集章规则、分阶段奖品机制（平安夜 / 圣诞 / 春节）、
+            朋友圈与社群推广文案、IP 形象动作与换装延展、到店美陈物料建议。
+          </div>
+        </div>
+      </article>
+
+      <!-- 作品 2 -->
+      <article class="work">
+        <div class="cover c2">市场调研</div>
+        <div class="work-body">
+          <h3>跨境品牌出海内容与市场调研报告</h3>
+          <div class="work-meta">角色：市场调研 · 内容分析 · 报告撰写</div>
+          <p>
+            围绕品牌海外目标市场、消费者需求与竞争格局完成双语调研，
+            提炼差异化卖点与后续内容选题方向。
+          </p>
+          <div class="tags">
+            <span class="tag">市场调研</span>
+            <span class="tag">双语报告</span>
+            <span class="tag">消费者分析</span>
+            <span class="tag">内容选题</span>
+          </div>
+          <div class="work-foot">
+            <button class="link-btn" data-detail="d2">查看详情 ↓</button>
+          </div>
+          <div class="work-detail" id="d2">
+            输出内容：目标人群分层（核心 / 次核心 / 延伸市场）、定价与渠道数据分析、
+            竞品对比与差异化机会、面向海外受众的内容选题建议，形成完整调研报告。
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 联系区块 ===== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="bar"></span>
+      <h2>联系我</h2>
+      <p>如果我的经历与岗位匹配，欢迎通过下方表单或联系方式与我取得联系。</p>
+    </div>
+
+    <div class="contact-grid">
+      <!-- 联系表单 -->
+      <div class="contact-card">
+        <h3>给我留言</h3>
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">您的称呼</label>
+            <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+          </div>
+          <div class="field">
+            <label for="email">邮箱 / 微信</label>
+            <input type="text" id="email" name="email" placeholder="方便对方回复到您的联系方式" required>
+          </div>
+          <div class="field">
+            <label for="message">留言内容</label>
+            <textarea id="message" name="message" placeholder="例如：岗位介绍、面试时间、合作意向…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">提交留言</button>
+          <div class="form-msg" id="formMsg">✓ 已收到您的留言，感谢联系，我会尽快回复！</div>
+        </form>
+      </div>
+
+      <!-- 联系方式 -->
+      <div class="contact-card">
+        <h3>联系方式</h3>
+        <ul class="contact-list">
+          <li>
+            <div class="icon">✉️</div>
+            <div>
+              <div class="t">邮箱</div>
+              <div class="d">918775073@qq.com</div>
+            </div>
+          </li>
+          <li>
+            <div class="icon">📱</div>
+            <div>
+              <div class="t">电话 / 微信</div>
+              <div class="d">15768329043（电话 / 微信同号）</div>
+            </div>
+          </li>
+          <li>
+            <div class="icon">🎓</div>
+            <div>
+              <div class="t">学校 · 班级 · 学号</div>
+              <div class="d">广东科技学院 · 市场营销升本一班 · 学号 2026301010130</div>
+            </div>
+          </li>
+          <li>
+            <div class="icon">📍</div>
+            <div>
+              <div class="t">所在地</div>
+              <div class="d">广东 · 东莞（可接受就近岗位安排）</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚 ===== -->
+<footer>
+  <div class="wrap foot">
+    <div>© 2027 漆奕霏 · 新媒体运营求职作品集</div>
+    <div class="info">
+      <span>姓名：漆奕霏</span>
+      <span>班级：市场营销升本一班</span>
+      <span>学号：2026301010130</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // 作品详情展开/收起
+  document.querySelectorAll('.link-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var detail = document.getElementById(btn.getAttribute('data-detail'));
+      var open = detail.classList.toggle('open');
+      btn.textContent = open ? '收起详情 ↑' : '查看详情 ↓';
+    });
+  });
+
+  // 联系表单：校验 + 反馈
+  var form = document.getElementById('contactForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var message = document.getElementById('message').value.trim();
+    if(!name || !email || !message){
+      msg.textContent = '✗ 请先填写称呼、联系方式和留言内容。';
+      msg.style.color = '#DC2626';
+      msg.classList.add('show');
+      return;
+    }
+    msg.textContent = '✓ 已收到您的留言，感谢联系，我会尽快回复！';
+    msg.style.color = '#16A34A';
+    msg.classList.add('show');
+    form.reset();
+  });
+</script>
+</body>
+</html>

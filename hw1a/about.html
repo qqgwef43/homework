@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1A · 作品集网页 · 漆奕霏</title>
+<style>
+  :root{--primary:#4F46E5;--primary-2:#7C3AED;--accent:#F97316;--bg:#F8FAFC;--card:#fff;--text:#1E293B;--muted:#64748B;--line:#E2E8F0;--radius:20px;--shadow:0 10px 30px rgba(31,41,55,.08)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .top{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  .back{color:var(--primary);font-weight:600;font-size:15px}
+  .code{font-size:13px;color:var(--muted)}
+  header{padding:18px 0 28px}
+  .tag-row{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+  .tag{font-size:12px;color:var(--primary);background:#EEF2FF;border-radius:6px;padding:3px 10px}
+  h1{font-size:30px;margin-bottom:10px}
+  .lead{color:var(--muted);font-size:16px;max-width:680px}
+  section{padding:18px 0 40px}
+  .sec-title{font-size:20px;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+  .sec-title::before{content:"";width:26px;height:4px;border-radius:999px;background:linear-gradient(90deg,var(--primary),var(--accent))}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;border-radius:12px;padding:12px 22px}
+  .btn-primary{background:linear-gradient(90deg,var(--primary),var(--primary-2));color:#fff;box-shadow:0 8px 20px rgba(79,70,229,.28)}
+  .btn-ghost{background:#fff;border:1px solid var(--line);color:var(--text)}
+  .btn-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+  .frame-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+  iframe{width:100%;height:640px;border:0;display:block;background:#fff}
+  .records{display:grid;grid-template-columns:1fr;gap:22px}
+  .rec{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+  .rec img{width:100%;display:block}
+  .rec .cap{padding:14px 18px;font-size:14px;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:26px 0;margin-top:20px;background:#fff}
+  .foot-note{color:var(--muted);font-size:14px}
+  @media(max-width:860px){iframe{height:460px}h1{font-size:24px}}
+</style>
+</head>
+<body>
+
+<div class="wrap top">
+  <a class="back" href="../">← 返回作业目录</a>
+  <span class="code">作业 1A</span>
+</div>
+
+<header class="wrap">
+  <div class="tag-row"><span class="tag">个人主页</span><span class="tag">HTML</span><span class="tag">求职作品集</span></div>
+  <h1>新媒体运营求职作品集网页</h1>
+  <p class="lead">单文件响应式个人主页，含导航栏、个人介绍、两个作品展示位、留言联系表单与联系方式，表单带提交校验与点击反馈，作品卡片带 hover 动画。下方为成品预览，可单独打开。</p>
+  <div class="btn-row">
+    <a class="btn btn-primary" href="index.html" target="_blank" rel="noopener">单独打开成品 ↗</a>
+  </div>
+</header>
+
+<section class="wrap">
+  <div class="sec-title">成品预览</div>
+  <div class="frame-card">
+    <iframe src="index.html" title="作品集网页预览"></iframe>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sec-title">AI 对话开发记录</div>
+  <div class="records">
+    <div class="rec"><img src="record-1.jpg" alt="对话记录 1"><div class="cap">记录 1：需求描述——单页个人作品集首页，页头、主体、页脚，含姓名、求职意向、两个作品位与联系表单。</div></div>
+    <div class="rec"><img src="record-2.jpg" alt="对话记录 2"><div class="cap">记录 2：补充个人信息——班级、学号、邮箱、电话微信，调整联系区块排版与移动端适配。</div></div>
+    <div class="rec"><img src="record-3.jpg" alt="对话记录 3"><div class="cap">记录 3：信息更新与卡片 hover 动画、表单成功弹窗优化确认。</div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-note">© 2026 漆奕霏 · 市场营销升本一班 · 学号 2026301010130</div>
+</footer>
+
+</body>
+</html>
